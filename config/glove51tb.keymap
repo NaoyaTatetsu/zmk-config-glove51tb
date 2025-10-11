@@ -123,8 +123,6 @@
 &trans          &trans             &trans           &trans  &trans  &trans        &trans  &trans  &trans         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &trans
 &kp LEFT_SHIFT  &trans             &trans           &trans  &trans  &kp LEFT_GUI  &trans  &trans  &kp RIGHT_GUI                                                   &trans  &trans
             >;
-
-            sensor-bindings = <&mouse_wheel_scroll SCRL_DOWN SCRL_UP>;
         };
 
         no_layer {
