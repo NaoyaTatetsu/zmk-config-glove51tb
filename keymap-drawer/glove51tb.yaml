@@ -51,7 +51,7 @@ layers:
   - SPACE
   - RIGHT GUI
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&ind_bat'
   FUN:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
