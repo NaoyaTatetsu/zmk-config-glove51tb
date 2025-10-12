@@ -106,7 +106,7 @@
         shift_layer {
             label = "SYM";
             bindings = <
-&kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp DOLLAR  &kp PERCENT  &kp LCTRL                           &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp UNDER          &kp PLUS
+&kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp DOLLAR  &kp PERCENT  &kp CARET                           &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp UNDER          &kp PLUS
 &trans           &trans       &trans    &trans      &trans       &trans     &trans  &kp LEFT_BRACE   &trans         &trans        &trans                &kp COLON              &kp DOUBLE_QUOTES  &kp PIPE
 &trans           &trans       &trans    &trans      &trans       &trans     &trans  &kp RIGHT_BRACE  &trans         &trans        &trans                &kp LESS_THAN          &kp GREATER_THAN   &kp QUESTION
 &trans           &trans       &trans    &trans      &trans       &trans     &trans  &trans           &trans                                                                    &trans             &trans
