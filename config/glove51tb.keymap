@@ -49,7 +49,7 @@
         compatible = "zmk,combos";
 
         scroll {
-            bindings = <&mo 4>;
+            bindings = <&mo 5>;
             key-positions = <35 36>;
         };
     };
@@ -76,10 +76,10 @@
         default_layer {
             label = "DEFAULT";
             bindings = <
-&kp ESC           &kp Q         &kp W   &kp E  &kp R  &kp T                                      &kp Y          &kp U  &kp I      &kp O    &kp P     &kp BSPC
-&kp TAB           &kp A         &kp S   &kp D  &kp F  &kp G         &trans     &trans            &kp H          &kp J  &kp K      &kp L    &trans    &kp RETURN
-&kp LEFT_CONTROL  &kp Z         &kp X   &kp C  &kp V  &kp B         &mo 2      &kp SINGLE_QUOTE  &kp N          &kp M  &kp COMMA  &kp DOT  &kp FSLH  &mo 1
-&kp LEFT_SHIFT    &kp LEFT_ALT  &trans  &mo 5  &mo 3  &kp LEFT_GUI  &kp SPACE  &kp SPACE         &kp RIGHT_GUI                             &trans    &ind_bat
+&kp ESC           &kp Q         &kp W   &kp E  &kp R  &kp T                                    &kp Y          &kp U  &kp I      &kp O    &kp P     &kp BSPC
+&kp TAB           &kp A         &kp S   &kp D  &kp F  &kp G         &trans     &kp LANGUAGE_1  &kp H          &kp J  &kp K      &kp L    &trans    &kp RETURN
+&kp LEFT_CONTROL  &kp Z         &kp X   &kp C  &kp V  &kp B         &mo 2      &kp LANGUAGE_2  &kp N          &kp M  &kp COMMA  &kp DOT  &kp FSLH  &mo 1
+&kp LEFT_SHIFT    &kp LEFT_ALT  &trans  &mo 4  &mo 3  &kp LEFT_GUI  &kp SPACE  &kp SPACE       &kp RIGHT_GUI                             &trans    &ind_bat
             >;
         };
 
@@ -113,16 +113,6 @@
             >;
         };
 
-        no_layer {
-            label = "MOUSE";
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                          &trans  &trans
-            >;
-        };
-
         scroll_layer {
             label = "SCROLL";
             bindings = <
@@ -130,6 +120,16 @@
 &trans            &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans  &trans  &trans            &trans  &trans  &trans             &mkp LCLK       &kp UP_ARROW    &mkp RCLK        &trans  &trans
 &kp LEFT_CONTROL  &trans             &trans           &trans  &trans  &trans            &trans  &trans  &trans             &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &trans
 &kp LEFT_SHIFT    &trans             &trans           &trans  &trans  &kp LEFT_COMMAND  &trans  &trans  &kp RIGHT_COMMAND                                                   &trans  &trans
+            >;
+        };
+
+        no_layer {
+            label = "MOUSE";
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                          &trans  &trans
             >;
         };
 
